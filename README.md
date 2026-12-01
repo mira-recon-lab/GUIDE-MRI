@@ -12,7 +12,7 @@ Scan-specific self-supervised methods rely on a compact CNN denoiser whose weigh
 
 <img src="figs/fig2.png" align="center" width="900px"> <br>
 
-*MPRAGE reconstruction with 2D CAIPIRINHA undersampling at R = 12 with ACS (a) and R = 16 with ACS (b). Within each group, the top row shows the fully sampled reference and reconstructions, the middle row shows the magnitude error maps (×4), and the bottom panels show enlarged views of the two color-coded regions of interest.*
+*MPRAGE reconstruction with 2D CAIPIRINHA undersampling at R = 12 with ACS (a) and R = 16 with ACS (b). Within each group, the top row shows the fully sampled reference and reconstructions, the middle row shows the magnitude error maps (×20), and the bottom panels show enlarged views of the two color-coded regions of interest.*
 
 <img src="figs/fig3.png" align="center" width="900px"> <br>
 
